@@ -915,7 +915,7 @@
     "danstat": {
       "Package": "danstat",
       "Version": "0.2.0",
-      "Source": "Repository",
+      "Source": "GitHub",
       "Type": "Package",
       "Title": "R Client for the Statistics Denmark Databank API",
       "Author": "Valeri Voev",
@@ -940,7 +940,13 @@
       ],
       "VignetteBuilder": "knitr",
       "NeedsCompilation": "no",
-      "Repository": "CRAN"
+      "Repository": "CRAN",
+      "RemoteType": "github",
+      "RemoteHost": "api.github.com",
+      "RemoteUsername": "cran",
+      "RemoteRepo": "danstat",
+      "RemoteRef": "master",
+      "RemoteSha": "c5cb04a732da1c7f956d6422d215df680b109121"
     },
     "data.table": {
       "Package": "data.table",
