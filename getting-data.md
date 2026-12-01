@@ -46,10 +46,10 @@ GET("https://icanhazdadjoke.com/")
 
 ``` output
 Response [https://icanhazdadjoke.com/]
-  Date: 2026-11-30 11:56
+  Date: 2026-12-01 12:30
   Status: 200
   Content-Type: text/html; charset=utf-8
-  Size: 11.5 kB
+  Size: 11.6 kB
 <!DOCTYPE html>
 <html lang="en">
   <head>
@@ -79,10 +79,10 @@ result
 
 ``` output
 Response [https://icanhazdadjoke.com/]
-  Date: 2026-11-30 11:56
+  Date: 2026-12-01 12:30
   Status: 200
   Content-Type: text/plain
-  Size: 74 B
+  Size: 71 B
 ```
 
 We still get the response from the server, telling us that Status is 200, and everything is OK. But where is our dad-joke?
@@ -99,7 +99,7 @@ No encoding supplied: defaulting to UTF-8.
 ```
 
 ``` output
-[1] "My new thesaurus is terrible. In fact, it's so bad, I'd say it's terrible."
+[1] "Why didn't the number 4 get into the nightclub? Because he is 2 square."
 ```
 
 There is a little warning about the encoding of the string. But now we have a dad-joke!
@@ -156,11 +156,11 @@ result
 
 ``` output
 Response [https://icanhazdadjoke.com/]
-  Date: 2026-11-30 11:56
+  Date: 2026-12-01 12:30
   Status: 200
   Content-Type: application/json
-  Size: 94 B
-{"id":"ozPf21LJJtc","joke":"Where does batman go to the bathroom? The batroom...
+  Size: 103 B
+{"id":"pOuzPmyIYob","joke":"What do you call an eagle who can play the piano?...
 ```
 
 Again - everything is nice and 200 = OK.
@@ -176,10 +176,10 @@ content(result)
 
 ``` output
 $id
-[1] "ozPf21LJJtc"
+[1] "pOuzPmyIYob"
 
 $joke
-[1] "Where does batman go to the bathroom? The batroom."
+[1] "What do you call an eagle who can play the piano? Talonted!"
 
 $status
 [1] 200
@@ -261,10 +261,10 @@ $results[[2]]$joke
 
 $results[[3]]
 $results[[3]]$id
-[1] "EBQfiyXD5ob"
+[1] "lyk3EIBQfxc"
 
 $results[[3]]$joke
-[1] "what do you call a dog that can do magic tricks? a labracadabrador"
+[1] "I went to the zoo the other day, there was only one dog in it. It was a shitzu."
 
 
 
@@ -309,30 +309,30 @@ $previous_page
 
 $results
             id
-1  YvkV8xXnjyd
-2  82wHlbaapzd
-3   71wsPKeF6h
-4  R7UfaahVfFd
-5  lyk3EIBQfxc
-6  DIeaUDlbUDd
-7  EBQfiyXD5ob
+1  82wHlbaapzd
+2  YvkV8xXnjyd
+3  lyk3EIBQfxc
+4  DIeaUDlbUDd
+5  EBQfiyXD5ob
+6  GtH6E6UD5Ed
+7   obhFBljb2g
 8  89MZLmWnWvc
-9  GtH6E6UD5Ed
-10  obhFBljb2g
+9  R7UfaahVfFd
+10  71wsPKeF6h
 11 AQn3wPKeqrc
 12 sPRnOfiyAAd
 13 Lmjqzsr49pb
                                                                                                                                                                                                                                                                          joke
-1                                                                                                                                                                                         Why did the cowboy have a weiner dog? Somebody told him to get a long little doggy.
-2  Me: If humans lose the ability to hear high frequency volumes as they get older, can my 4 week old son hear a dog whistle?\r\n\r\nDoctor: No, humans can never hear that high of a frequency no matter what age they are.\r\n\r\nMe: Trick question... dogs can't whistle.
-3                                                                                                                                                                                                                           What did the dog say to the two trees? Bark bark.
-4                                                                                                                                                                                     My dog used to chase people on a bike a lot. It got so bad I had to take his bike away.
-5                                                                                                                                                                                             I went to the zoo the other day, there was only one dog in it. It was a shitzu.
-6                                                                                                                                                                                                                          “My Dog has no nose.” “How does he smell?” “Awful”
-7                                                                                                                                                                                                          what do you call a dog that can do magic tricks? a labracadabrador
+1  Me: If humans lose the ability to hear high frequency volumes as they get older, can my 4 week old son hear a dog whistle?\r\n\r\nDoctor: No, humans can never hear that high of a frequency no matter what age they are.\r\n\r\nMe: Trick question... dogs can't whistle.
+2                                                                                                                                                                                         Why did the cowboy have a weiner dog? Somebody told him to get a long little doggy.
+3                                                                                                                                                                                             I went to the zoo the other day, there was only one dog in it. It was a shitzu.
+4                                                                                                                                                                                                                          “My Dog has no nose.” “How does he smell?” “Awful”
+5                                                                                                                                                                                                          what do you call a dog that can do magic tricks? a labracadabrador
+6                                                                                                                                                                                                What kind of dog lives in a particle accelerator? A Fermilabrador Retriever.
+7                                                                                                                                                                                     I adopted my dog from a blacksmith. As soon as we got home he made a bolt for the door.
 8                                                                                                                                                I can't take my dog to the pond anymore because the ducks keep attacking him. That's what I get for buying a pure bread dog.
-9                                                                                                                                                                                                What kind of dog lives in a particle accelerator? A Fermilabrador Retriever.
-10                                                                                                                                                                                    I adopted my dog from a blacksmith. As soon as we got home he made a bolt for the door.
+9                                                                                                                                                                                     My dog used to chase people on a bike a lot. It got so bad I had to take his bike away.
+10                                                                                                                                                                                                                          What did the dog say to the two trees? Bark bark.
 11                                                                                                                                                                                                  It was raining cats and dogs the other day. I almost stepped in a poodle.
 12                                                                                                                                              At the boxing match, the dad got into the popcorn line and the line for hot dogs, but he wanted to stay out of the punchline.
 13                                                                                                                                                                                            What did the Zen Buddist say to the hotdog vendor? Make me one with everything.
@@ -394,29 +394,29 @@ $previous_page
 
 $results
             id
-1     daaUfibh
-2  iGJeVKmWDlb
-3   8UnrHe2T0g
-4  1wkqrcNCljb
-5  O7haxA5Tfxc
-6  AQn3wPKeqrc
+1  iGJeVKmWDlb
+2   8UnrHe2T0g
+3     daaUfibh
+4  O7haxA5Tfxc
+5  AQn3wPKeqrc
+6  0wcFBQfiGBd
 7  TS0gFlqr4ob
-8  0wcFBQfiGBd
-9  0DdaxAX0orc
+8  0DdaxAX0orc
+9  BQfaxsHBsrc
 10   39Etc2orc
-11 BQfaxsHBsrc
+11 1wkqrcNCljb
                                                                                   joke
-1            Why was the big cat disqualified from the race? Because it was a cheetah.
-2                  My cat was just sick on the carpet, I don’t think it’s feline well.
-3                                 ‘Put the cat out’ … ‘I didn’t realize it was on fire
-4          Did you know that protons have mass? I didn't even know they were catholic.
-5                                         Where do cats write notes?\r\nScratch Paper!
-6            It was raining cats and dogs the other day. I almost stepped in a poodle.
+1                  My cat was just sick on the carpet, I don’t think it’s feline well.
+2                                 ‘Put the cat out’ … ‘I didn’t realize it was on fire
+3            Why was the big cat disqualified from the race? Because it was a cheetah.
+4                                         Where do cats write notes?\r\nScratch Paper!
+5            It was raining cats and dogs the other day. I almost stepped in a poodle.
+6             Did you hear the joke about the wandering nun? She was a roman catholic.
 7                      What do you call a group of disorganized cats? A cat-tastrophe.
-8             Did you hear the joke about the wandering nun? She was a roman catholic.
-9                         I accidentally took my cats meds last night. Don’t ask meow.
+8                         I accidentally took my cats meds last night. Don’t ask meow.
+9                                        What do you call a pile of cats?  A Meowtain.
 10 Why did the man run around his bed? Because he was trying to catch up on his sleep!
-11                                       What do you call a pile of cats?  A Meowtain.
+11         Did you know that protons have mass? I didn't even know they were catholic.
 
 $search_term
 [1] "cat"
