@@ -142,7 +142,7 @@ result
 
 ``` output
 Response [https://api.statbank.dk/v1/subjects]
-  Date: 2026-12-08 09:56
+  Date: 2026-12-08 10:27
   Status: 200
   Content-Type: text/json; charset=utf-8
   Size: 903 B
